@@ -1,7 +1,7 @@
 # Nigeria Weather Data Analysis | Excel Project
 
 <p align="center">
-  <img src="images/dashboard_preview.png" alt="Nigeria Weather Data Analysis Dashboard Preview" width="900">
+  <img src="dashboard_preview.png" alt="Nigeria Weather Data Analysis Dashboard Preview" width="900">
 </p>
 
 <p align="center">
@@ -100,40 +100,4 @@ The analysis showed 140 observations in the Very High UV category and 49 in the 
 
 ### 6. Correlation Between Weather Variables
 
-All the correlations I calculated were very weak. Wind speed showed almost no correlation with rainfall (0.037) or humidity (-0.068). This means that changes in these variables did not show a meaningful linear relationship with wind speed in this dataset.
-
-## Things to Keep in Mind
-
-- Each date in the dataset has only one observation, from one city. So each city has roughly 100 days of data, not a full daily record, and the numbers for 93 to 113 observations per city are not exactly equal.
-- The data ends in mid-May 2026, so 2026 only covers part of the year.
-- I have not compared the data with official weather records, so the results show my analysis approach rather than final conclusions about Nigeria's climate.
-
-## Dashboard
-
-The Excel dashboard brings the key findings together in one place. It allows users to explore weather conditions, compare cities and understand patterns through interactive charts and slicers.
-
-To use it, open the Excel file in desktop Excel, go to the **Dashboard Chetan** sheet and click the City or Year slicers. Slicers don't work in GitHub's file preview, so you can watch the walkthrough video above for a quick look.
-
-## Project Files
-
-| File | Description |
-|---|---|
-| `data/nigeria_weather_analysis.xlsx` | Cleaned dataset, PivotTables, statistical analysis and interactive dashboard |
-| `report/project_report.docx` | Detailed project report covering the analysis and findings |
-| `presentation/project_presentation.pptx` | Presentation explaining the problem, analysis and key findings |
-| `media/dashboard_walkthrough.mp4` | Short video walkthrough of the project and dashboard |
-| `images/dashboard_preview.png` | Project cover image |
-
-## What I Learned
-
-Working on this project helped me improve my practical Excel and data analysis skills. I got hands-on experience with data cleaning, PivotTables, statistical analysis, correlation and dashboard creation.
-
-One of the most important things I learned was how to move beyond simply creating charts and use data to identify patterns, compare results and communicate meaningful findings.
-
-## Author
-
-**Chetan Adhikari**
-
-Aspiring Data Analyst
-
-[Connect with me on LinkedIn](https://www.linkedin.com/in/chetan-a-adhikari)
+All the correlations I calculated were very weak. Wind speed showed almost no
