@@ -1,6 +1,10 @@
 
 # Nigeria Weather Data Analysis | Excel Project
 
+<p align="center">
+  <img src="thumbnail.png" alt="Nigeria Weather Data Analysis Dashboard Preview" width="900">
+</p>
+
 ## Project Introduction
 
 Weather conditions can affect everyday activities, especially in areas where people work outdoors. Temperature is important, but factors like humidity, rainfall, wind speed and UV levels also play a role.
@@ -110,4 +114,4 @@ One of the most important things I learned was how to move beyond simply creatin
 
 Data Analytics Enthusiast
 
-[Connect with me on LinkedIn](www.linkedin.com/in/chetan-a-adhikari)
+[Connect with me on LinkedIn](https://www.linkedin.com/feed/)
