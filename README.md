@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <b>▶ <a href="media/dashboard_walkthrough.mp4">Watch the 1-minute dashboard walkthrough</a></b>
+  <b>▶ <a href="Chetan_Adhikari_Excel_Capstone_Showcase.mp4">Watch the 1-minute dashboard walkthrough</a></b>
 </p>
 
 ## Project Introduction
