@@ -1,45 +1,113 @@
-# environmental-data-analysis-nigeria
-# Nigeria Urban Climate & Weather Data Analysis
 
-![Environmental Data Analysis Showcase](thumbnail.png)
+# Nigeria Weather Data Analysis | Excel Project
 
-An end-to-end environmental data analysis examining **500 weather observations** across five major Nigerian cities (**Abuja, Enugu, Kano, Lagos, and Port Harcourt**) over a **17-month period (Jan 2025 – May 2026)** using Microsoft Excel.
+## Project Introduction
 
-## Project Overview
-Weather alone cannot be judged by temperature—outdoor comfort and operational risk depend on humidity, rainfall, wind speed, and UV exposure. This project cleans, analyzes, and visualizes multi-variable weather data to build a practical **Outdoor Readiness Framework** for field operations, logistics, construction, and event planning.
+Weather conditions can affect everyday activities, especially in areas where people work outdoors. Temperature is important, but factors like humidity, rainfall, wind speed and UV levels also play a role.
 
-## Tools & Techniques Used
-- **Microsoft Excel:** Data cleaning, PivotTables, PivotCharts, slicers, descriptive statistics, correlation analysis, and interactive dashboard design
-- **Documentation & Storytelling:** Written project report (`.docx`), Problem–Solution–Benefit presentation (`.pptx`), and a 60-second showcase video (`.mp4`)
+In this project, I analysed weather data from five major cities in Nigeria to understand weather patterns, compare conditions across cities and identify possible weather-related risks.
+
+The project includes 500 weather observations collected between January 2025 and May 2026. I used Microsoft Excel to clean the data, perform analysis and create an interactive dashboard.
+
+## Project Objectives
+
+The main objectives of this project were:
+
+- To understand temperature, humidity, rainfall and wind patterns across five Nigerian cities.
+- To compare weather conditions between different cities.
+- To identify monthly and seasonal changes in weather.
+- To analyse UV levels and understand potential exposure risks.
+- To explore relationships between different weather variables.
+- To present the findings through charts, PivotTables and an interactive dashboard.
+
+## Tools & Techniques
+
+**Tool Used:** Microsoft Excel
+
+**Techniques:**
+- Data cleaning and preparation
+- PivotTables and PivotCharts
+- Descriptive statistics (Mean, Median, Mode, Variance and Standard Deviation)
+- Correlation analysis
+- Data visualization
+- Interactive dashboard creation using slicers
+
+## Dataset Overview
+
+The dataset contains 500 weather observations from five Nigerian cities:
+
+1. Abuja
+2. Enugu
+3. Kano
+4. Lagos
+5. Port Harcourt
+
+It covers a 17-month period, from January 2025 to May 2026.
+
+The dataset includes weather-related information such as:
+
+- Temperature
+- Humidity
+- Wind Speed
+- Rainfall
+- Atmospheric Pressure
+- Weather Conditions
+- UV Index
 
 ## Key Findings
-- **Warm & Humid Baseline:** Average temperature is **28.13°C** (range: 18°C to 38°C) and average relative humidity is **70.60%**, with **197/500** observations categorized as *Hot & Humid* and only **67/500** as *Comfortable*.
-- **Thermal Equilibrium Across Cities:** Average temperatures vary by less than 1°C across all five hubs—**Port Harcourt** is warmest (**28.53°C**) and **Enugu** is coolest (**27.56°C**).
-- **City-Level Extremes:**
-  - **Port Harcourt** recorded the peak max temperature (**38°C**) and peak wind speed (**34.9 km/h**), yet the lowest average humidity (**68.37%**).
-  - **Kano** recorded the highest average rainfall (**64.08 mm**) and highest average humidity (**72.62%**), accounting for 3 of 7 dataset extremes (98% max humidity, 18°C min temp, UV index 11).
-  - **Abuja** recorded the maximum single rainfall (**120 mm**), while **Enugu** had the lowest average rainfall (**53.2 mm**) and minimum pressure (**980 hPa**).
-- **Seasonal Shifts:** Temperatures peak in late Q1 (**Feb 2025 at 29.03°C**, **Mar 2026 at 28.91°C**) and dip in August (**26.60°C**). Rainfall surged to **74.88 mm** in May 2026.
-- **UV Risk Exposure:** **Very High** (140 observations) and **Extreme** (49 observations) UV levels make sun exposure a critical secondary safety layer.
-- **Weak Correlations:** Wind speed shows near-zero correlation with rainfall (**0.024**) and humidity (**-0.068**), meaning wind must be tracked as an independent hazard layer.
 
-## Repository Contents
+After analysing the dataset, I identified the following findings:
+
+### 1. Temperature and Humidity
+
+The average temperature across the dataset was 28.13°C, while average humidity was 70.60%. Out of 500 observations, 197 were classified as Hot & Humid, while only 67 fell into the Comfortable category.
+
+### 2. Temperature Comparison Across Cities
+
+The average temperatures across the five cities were relatively close. Port Harcourt recorded the highest average temperature at 28.53°C, while Enugu had the lowest at 27.56°C.
+
+### 3. Rainfall and Weather Extremes
+
+Kano recorded the highest average rainfall at 64.08 mm. Abuja had the highest single rainfall observation of 120 mm.
+
+Port Harcourt also recorded the highest temperature of 38°C and the highest wind speed of 34.9 km/h.
+
+### 4. Monthly Weather Patterns
+
+Temperatures were relatively high during February 2025 and March 2026, while August recorded the lowest average temperature at 26.60°C. Rainfall reached an average of 74.88 mm in May 2026.
+
+### 5. UV Index Analysis
+
+The analysis showed 140 observations in the Very High UV category and 49 in the Extreme category. This highlights the importance of considering UV exposure when studying outdoor weather conditions.
+
+### 6. Correlation Between Weather Variables
+
+Wind speed showed almost no correlation with rainfall (0.024) or humidity (-0.068). This means that changes in these variables did not show a meaningful linear relationship with wind speed in this dataset.
+
+## Dashboard
+
+The Excel dashboard brings the key findings together in one place. It allows users to explore weather conditions, compare cities and understand patterns through interactive charts and slicers.
+
+## Project Files
+
 | File | Description |
-|------|-------------|
-| `Environmental_Data_Project_Final.xlsx` | Cleaned dataset (500 records), PivotTables, statistical summaries, and interactive dashboard |
-| `Environmental_Data_Analysis_Project_Report_Final.docx` | Final project report detailing methodology, cleaning steps, visuals, and conclusions |
-| `Environmental_Data_Problem_Solution_Benefit_Presentation_Final.pptx` | 9-slide presentation framing findings into an actionable Outdoor Readiness Framework |
-| `Chetan_Adhikari_Excel_Capstone_Showcase.mp4` | 60-second video walkthrough of the project and dashboard |
-| `thumbnail.png` | Project cover visual |
+|---|---|
+| `Environmental_Data_Project_Final.xlsx` | Cleaned dataset, PivotTables, statistical analysis and interactive dashboard |
+| `Environmental_Data_Analysis_Project_Report_Final.docx` | Detailed project report covering the analysis and findings |
+| `Environmental_Data_Problem_Solution_Benefit_Presentation_Final.pptx` | Presentation explaining the problem, analysis and key findings |
+| `Chetan_Adhikari_Excel_Capstone_Showcase.mp4` | Short video walkthrough of the project and dashboard |
+| `thumbnail.png` | Project cover image |
 
-## Outdoor Readiness Framework
-1. **Check Heat:** Temperature
-2. **Check Feel:** Humidity / Comfort Category
-3. **Check Disruption:** Rain & Storm Conditions
-4. **Check Exposure:** UV Index & Wind Speed
-5. **Decide:** Go / Modify / Postpone
+## What I Learned
+
+Working on this project helped me improve my practical Excel and data analysis skills. I got hands-on experience with data cleaning, PivotTables, statistical analysis, correlation and dashboard creation.
+
+One of the most important things I learned was how to move beyond simply creating charts and use data to identify patterns, compare results and communicate meaningful findings.
 
 ## Author
-**Chetan Adhikari** | Mentor: Jaya Pandey  
-[LinkedIn Profile](https://www.linkedin.com/in/chetan-a-adhikari)
 
+**Chetan Adhikari**
+
+Data Analytics Enthusiast
+
+[Connect with me on LinkedIn](www.linkedin.com/in/chetan-a-adhikari)
