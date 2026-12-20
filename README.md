@@ -114,4 +114,4 @@ One of the most important things I learned was how to move beyond simply creatin
 
 Data Analytics Enthusiast
 
-[Connect with me on LinkedIn](https://www.linkedin.com/feed/)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/chetan-a-adhikari)
